@@ -6,6 +6,6 @@ nodes:
     labels:
       mongo-data: "true"
     extraMounts:
-      - hostPath: /workspaces/aw-devops-exam-2026/multi-component-app/data
+      - hostPath: /workspaces/mongo-location
         containerPath: /mnt/mongo-data
   - role: worker
